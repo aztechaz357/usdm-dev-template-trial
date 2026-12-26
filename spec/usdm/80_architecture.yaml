@@ -1,0 +1,25 @@
+group: ARCH
+title: 構造と文書
+summary: 直し続けられる構造と文書を保つ。
+requirements:
+  - id: REQ-ARCH-01
+    text: 変えるときの影響が、分かり、広がらないこと
+    reason: 部品どうしが混ざると、小さな変更でも全体を確かめ直すことになるため
+    status: implemented
+    specs:
+      - id: SPEC-ARCH-001
+        kind: constraint
+        text: 部品ごとに決めたもの以外の、外の部品を使わない
+      - id: SPEC-ARCH-002
+        text: 仕様・実装・テストのつながりの抜けと食い違いを見つけ、CI を失敗させる
+      - id: SPEC-ARCH-003
+        text: 文書を 1 つのサイトにまとめる。文書どうしのリンクはサイトの中で、コードへのリンクは GitHub でつながる
+  - id: REQ-ARCH-02
+    text: リポジトリの設定を、いつでも同じ形に戻せること
+    reason: 画面で 1 つずつ設定すると、抜けに気づけないため
+    status: implemented
+    specs:
+      - id: SPEC-ARCH-004
+        text: ラベル・Pages・ロードマップ・main の保護のうち、足りないものだけを作る。そろっていれば何もしない
+      - id: SPEC-ARCH-005
+        text: 指定がなければ、行うことを出すだけで、GitHub を変えない

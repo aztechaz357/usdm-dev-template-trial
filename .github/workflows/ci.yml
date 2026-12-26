@@ -1,0 +1,31 @@
+# CI: 手元と同じ just all（整形・静的解析、型検査、テスト、つながりの検査）と、サイトの組み立て
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# 同じブランチ / PR の古い実行は、新しい push で中断する
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # 名前を変えるときは project.json の requiredChecks も変え、just github --apply で main の保護に反映する
+  all:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: pipx install rust-just==1.59.0
+      - run: just all
+      - run: just site

@@ -1,0 +1,30 @@
+# 書き方の見本。src/core/shorten.ts と一緒に、自分の要求に置き換える
+group: TITLE
+title: 題の表示（見本）
+summary: 長い題を、一覧に収まる長さにする。
+parameters:
+  - name: max_length
+    value: 20
+    unit: 文字
+    text: 題の文字数の上限
+requirements:
+  - id: REQ-TITLE-01
+    text: 長い題があっても、一覧が崩れないこと
+    reason: 題が何行にもなると、ほかの項目を見比べられないため
+    status: implemented
+    specs:
+      - id: SPEC-TITLE-001
+        text: max_length を超える題は、終わりを「…」にして上限に収める
+        params: [max_length]
+      - id: SPEC-TITLE-002
+        text: 題の前後の空白は除く
+      - id: SPEC-TITLE-003
+        kind: constraint
+        text: 縮めた題をもう一度縮めても、変わらない
+  - id: REQ-TITLE-02
+    text: 縮めた題の、元の文を読めること
+    reason: 終わりが違うだけの題を、見分けられないため
+    status: planned
+    specs:
+      - id: SPEC-TITLE-004
+        text: 縮めた題にカーソルを置くと、元の題を出す
