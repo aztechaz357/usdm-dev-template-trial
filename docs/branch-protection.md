@@ -4,7 +4,7 @@
 
 ## 保護の内容
 
-GitHub の[ルールセット](https://github.com/aztechaz357/usdm-dev-template/rules)「main の保護」で守る。持ち主も例外にしない。
+GitHub の[ルールセット](https://github.com/aztechaz357/usdm-dev-template-trial/rules)「main の保護」で守る。持ち主も例外にしない。
 
 | ルール           | 内容                                                                                 |
 | ---------------- | ------------------------------------------------------------------------------------ |
@@ -83,23 +83,23 @@ flowchart TD
 画面では、リポジトリの **Settings → Rules → Rulesets** で切り替える。コマンドでは、はじめにルールセットの番号を調べる:
 
 ```powershell
-gh api repos/aztechaz357/usdm-dev-template/rulesets --jq '.[].id'
+gh api repos/aztechaz357/usdm-dev-template-trial/rulesets --jq '.[].id'
 ```
 
 止めるとき（`番号` を、調べた番号に替える）:
 
 ```powershell
-gh api -X PUT repos/aztechaz357/usdm-dev-template/rulesets/番号 -f enforcement=disabled
+gh api -X PUT repos/aztechaz357/usdm-dev-template-trial/rulesets/番号 -f enforcement=disabled
 ```
 
 元に戻すとき:
 
 ```powershell
-gh api -X PUT repos/aztechaz357/usdm-dev-template/rulesets/番号 -f enforcement=active
+gh api -X PUT repos/aztechaz357/usdm-dev-template-trial/rulesets/番号 -f enforcement=active
 ```
 
 効いているルールを確かめるとき（4 つ出ればよい）:
 
 ```powershell
-gh api repos/aztechaz357/usdm-dev-template/rules/branches/main --jq '.[].type'
+gh api repos/aztechaz357/usdm-dev-template-trial/rules/branches/main --jq '.[].type'
 ```

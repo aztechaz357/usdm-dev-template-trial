@@ -1,6 +1,6 @@
 <!-- spec/usdm/*.yaml と、コードの印から `just trace` で生成する。直接編集しない。 -->
 
-# 要求仕様書（USDM） — usdm-dev-template
+# 要求仕様書（USDM） — usdm-dev-template-trial
 
 要求 → 理由 → 説明 → 仕様の階層で書く。要求は「できること」、仕様は実装とテストで確かめられる粒度の振る舞いを表す。
 

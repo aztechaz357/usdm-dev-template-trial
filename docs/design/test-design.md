@@ -1,4 +1,4 @@
-# テスト設計書 — usdm-dev-template
+# テスト設計書 — usdm-dev-template-trial
 
 > 見本。`〈…〉` を自分の内容に置き換え、要らない節は消す。
 

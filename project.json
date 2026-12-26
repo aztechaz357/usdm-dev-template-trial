@@ -1,12 +1,15 @@
 {
   "owner": "aztechaz357",
-  "name": "usdm-dev-template",
-  "summary": "Issue 駆動と USDM の要求仕様書で開発を進めるための、リポジトリのひな形",
+  "name": "usdm-dev-template-trial",
+  "summary": "テンプレートの試し（消してよい）",
   "code": ["src/**/*.{ts,tsx}", "packages/*/src/**/*.{ts,tsx}", "spec/tools/*.ts", "setup/*.ts"],
   "playwright": [],
   "requiredChecks": ["all"],
   "roadmap": {
-    "source": { "owner": "aztechaz357", "number": 14 },
+    "source": {
+      "owner": "aztechaz357",
+      "number": 14
+    },
     "areas": ["機能", "文書", "共通"]
   }
 }
