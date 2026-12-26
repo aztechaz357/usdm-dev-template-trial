@@ -1,6 +1,6 @@
 <!-- spec/usdm/*.yaml と、コードの印から `just trace` で生成する。直接編集しない。 -->
 
-# トレーサビリティマトリクス — usdm-dev-template
+# トレーサビリティマトリクス — usdm-dev-template-trial
 
 要求から仕様、実装、テストまでのつながりを示す。抜けや食い違いがあると CI が失敗する。
 

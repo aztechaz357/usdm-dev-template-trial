@@ -1,6 +1,6 @@
 <!-- spec/usdm/*.yaml と、コードの印から `just trace` で生成する。直接編集しない。 -->
 
-# 仕様書 — usdm-dev-template
+# 仕様書 — usdm-dev-template-trial
 
 [要求仕様書](requirements-spec.md)の仕様を 1 件ずつ取り出し、上位の要求・種別・検証の方法をまとめる。
 
